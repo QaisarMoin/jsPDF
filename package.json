@@ -88,8 +88,8 @@
     "yarpm": "^0.2.1"
   },
   "scripts": {
-    "start": "ws",
-    "build": "rollup --config rollup.config.js",
+    "start": "node init && ws",
+    "build": "node init && rollup --config rollup.config.js",
     "version": "yarpm run build && yarpm run generate-docs && git add -A dist docs",
     "pretest": "yarpm run build",
     "test": "yarpm run test-node && yarpm run test-saucelabs",
